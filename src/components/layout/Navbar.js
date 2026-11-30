@@ -27,7 +27,7 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className={${styles.link} ${link.match(pathname) ? styles.active : ""}}
+              className={`${styles.link} ${link.match(pathname) ? styles.active : ""}`}
             >
               {link.label}
               {link.showBadge && alerts.length > 0 && <span className={styles.badge}>{alerts.length}</span>}
