@@ -1,0 +1,48 @@
+.card {
+  max-width: 696px;
+}
+
+.section {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 28px 28px 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.number {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.fields {
+  display: grid;
+  gap: 24px;
+  padding: 28px;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 20px 28px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 560px) {
+  .pair {
+    grid-template-columns: 1fr;
+  }
+}
