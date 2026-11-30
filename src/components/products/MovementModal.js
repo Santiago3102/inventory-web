@@ -17,7 +17,7 @@ export default function MovementModal({ product, type, onClose, onSaved }) {
   const stockAfter = isEntry ? product.current_stock + amount : product.current_stock - amount;
   const sign = isEntry ? "+" : "−";
   // "—" when the exit is bigger than the stock: that movement would be refused.
-  const preview = !validAmount ? ${product.current_stock} ${sign} cantidad : stockAfter < 0 ? "—" : stockAfter;
+  const preview = !validAmount ? `${product.current_stock} ${sign} cantidad` : stockAfter < 0 ? "—" : stockAfter;
 
   async function submit(event) {
     event.preventDefault();
@@ -64,7 +64,7 @@ export default function MovementModal({ product, type, onClose, onSaved }) {
             min="1"
             step="1"
             placeholder="0"
-            className={field-input ${fieldError ? "invalid" : ""}}
+            className={`field-input ${fieldError ? "invalid" : ""}`}
             value={quantity}
             onChange={(event) => {
               setQuantity(event.target.value);
