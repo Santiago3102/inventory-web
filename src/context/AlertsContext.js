@@ -7,7 +7,7 @@ const AlertsContext = createContext(null);
 
 /**
  * Shares the low-stock alerts with the navbar badge and the alerts page.
- * Call reload() after any change that can modify the stock.
+ * Call `reload()` after any change that can modify the stock.
  */
 export function AlertsProvider({ children }) {
   const [alerts, setAlerts] = useState([]);

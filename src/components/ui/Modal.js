@@ -20,7 +20,8 @@ export default function Modal({ eyebrow, title, onClose, footer, children }) {
       className={styles.overlay}
       onMouseDown={(event) => event.target === event.currentTarget && onClose()}
     >
-     <div className={`panel ${styles.dialog}`} role="dialog" aria-modal="true" aria-label={title}>   <div className={styles.head}>
+      <div className={`panel ${styles.dialog}`} role="dialog" aria-modal="true" aria-label={title}>
+        <div className={styles.head}>
           <div>
             {eyebrow && <div className="eyebrow">{eyebrow}</div>}
             <h2 className={styles.title}>{title}</h2>
