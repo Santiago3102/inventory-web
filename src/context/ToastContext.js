@@ -23,8 +23,7 @@ export function ToastProvider({ children }) {
     <ToastContext.Provider value={value}>
       {children}
       {toast && (
-        <div className={${styles.toast} ${toast.type === "error" ? styles.error : ""}} role="status">
-          {toast.message}
+       <div className={`${styles.toast} ${toast.type === "error" ? styles.error : ""}`} role="status">   {toast.message}
         </div>
       )}
     </ToastContext.Provider>
